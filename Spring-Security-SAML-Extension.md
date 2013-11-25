@@ -3,4 +3,4 @@ combination of SAML 2.0 and other authentication and federation mechanisms in a 
 All products supporting SAML 2.0 in the Identity Provider mode (e.g. ADFS 2.0, Shibboleth, OpenAM/
 OpenSSO, RM5 IdM or Ping Federate) can be used to connect with Spring Security SAML Extension.
 
-For details see [SAML Extension home page](http://static.springsource.org/spring-security/site/extensions/saml/index.html).
+For details see [SAML Extension home page](http://projects.spring.io/spring-security-saml/).
